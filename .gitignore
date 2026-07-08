@@ -1,0 +1,5 @@
+build/
+.vscode/
+*.bin
+*.log
+sdkconfig.old
